@@ -1,0 +1,11 @@
+# vim 临时文件
+*.swp
+*.swo
+*~
+
+# 编辑器/系统
+.DS_Store
+
+# Python 缓存
+__pycache__/
+*.pyc
